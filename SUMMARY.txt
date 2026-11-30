@@ -1,4 +1,4 @@
-TVBox 接口抓取报告  20261130_004715
+TVBox 接口抓取报告  20261201_010220
 ==============================================================
 
 [裤佬线路] okhttp/3.15
@@ -56,10 +56,10 @@ TVBox 接口抓取报告  20261130_004715
   文件: tvbox/嗷呜.json
   成功URL: http://www.英格里希嗷呜.top/tv
 
-[嗷呜2线] 
-  状态: FAILED
-  文件: None
-  成功URL: 
+[嗷呜2线] okhttp/3.15
+  状态: JSON
+  文件: tvbox/嗷呜2线.json
+  成功URL: https://9763.kstore.vip/aowu.json
 
 [嗷呜3线] okhttp/3.15
   状态: JSON
@@ -67,9 +67,9 @@ TVBox 接口抓取报告  20261130_004715
   成功URL: http://itv666.cc/aowu/config.webp
 
 [肥猫] okhttp/3.15
-  状态: JSON
+  状态: TEXT
   文件: tvbox/肥猫.json
-  成功URL: http://肥猫.net
+  成功URL: http://w.junce.dpdns.org/fm.gif
 
 [肥猫2线] 
   状态: FAILED
@@ -146,10 +146,10 @@ TVBox 接口抓取报告  20261130_004715
   文件: tvbox/南风2线.json
   成功URL: https://gh-proxy.com/raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json
 
-[潇洒] 
-  状态: FAILED
-  文件: None
-  成功URL: 
+[潇洒] okhttp/3.15
+  状态: JSON
+  文件: tvbox/潇洒.json
+  成功URL: https://9877.kstore.space/sun.json
 
 [潇洒5线] 
   状态: FAILED
@@ -301,10 +301,10 @@ TVBox 接口抓取报告  20261130_004715
   文件: tvbox/天神.json
   成功URL: https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/天神IY.png
 
-[星微Vip] okhttp/3.15
-  状态: JSON
-  文件: tvbox/星微Vip.json
-  成功URL: https://7337.kstore.vip/xw/测试勿传
+[星微Vip] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [健康家用] okhttp/3.15
   状态: JSON
