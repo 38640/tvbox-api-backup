@@ -1289,6 +1289,15 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "河豚",
+      "name": "河豚",
+      "type": 3,
+      "api": "https://pan.szfx.top/down.php/557ba3026165030a445ab170c81c6d1f.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     }
   ],
   "parses": [
