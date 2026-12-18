@@ -1,4 +1,4 @@
-TVBox 接口抓取报告  20261218_042819
+TVBox 接口抓取报告  20261219_042713
 ==============================================================
 
 [裤佬线路] okhttp/3.15
@@ -6,10 +6,10 @@ TVBox 接口抓取报告  20261218_042819
   文件: tvbox/裤佬线路.json
   成功URL: https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/Jsnzkpg/Jsnzkpg
 
-[小伙伴] okhttp/3.15
-  状态: TEXT
-  文件: tvbox/小伙伴.json
-  成功URL: http://hb.小虎斑.site:25252/仅供测试
+[小伙伴] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [幸福年年] okhttp/3.15
   状态: JSON
@@ -161,10 +161,10 @@ TVBox 接口抓取报告  20261218_042819
   文件: None
   成功URL: 
 
-[嗨哥魔改] 
-  状态: FAILED
-  文件: None
-  成功URL: 
+[嗨哥魔改] okhttp/3.15
+  状态: TEXT
+  文件: tvbox/嗨哥魔改.json
+  成功URL: https://api.hgyx.vip/hgyx.json
 
 [讴歌] 
   状态: FAILED
